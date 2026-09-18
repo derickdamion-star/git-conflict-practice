@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Device Heartbeat Dashboard</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f8;
+        margin: 0;
+        padding: 40px;
+    }
+
+    .container {
+        max-width: 900px;
+        margin: auto;
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+        margin-bottom: 5px;
+    }
+
+    p {
+        color: #666;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 25px;
+    }
+
+    th,
+    td {
+        padding: 12px;
+        border-bottom: 1px solid #ddd;
+        text-align: left;
+    }
+
+    th {
+        background: #f1f3f5;
+    }
+</style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Device Heartbeat Dashboard</h1>
+
+        <p>Recent device heartbeat reports</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Serial</th>
+                    <th>Status</th>
+                    <th>Signal</th>
+                    <th>Received At</th>
+                </tr>
+            </thead>
+
+            <tbody id="heartbeatTable">
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
